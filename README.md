@@ -31,7 +31,7 @@
 
 ## Let's Connect
 
-- 📍 Pretoria, South Africa
+- 📍 Kempton Park, South Africa
 - 📧 Reach me on [GitHub](https://github.com/tshegofatso-masinge)
 
 ---
