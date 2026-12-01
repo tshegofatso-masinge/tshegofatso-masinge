@@ -1,39 +1,29 @@
-# Hey there! I'm Tshegofatso Masinge 👋
+# Hi there! I'm Tshegofatso Masinge
 
-## About Me
+Computer Science student at the University of Pretoria. I spend most of my time writing Java, building things for the web, and figuring out how stuff works under the hood.
 
-🎓 Computer Science student at the **University of Pretoria**  
-💻 Currently learning **Python**, **Java**, and **web development**  
-📱 Building cross-platform apps with **Flet** (Python)  
-📐 Exploring the intersection of **linear algebra** and code  
-📸 Aspiring model
+### What I'm up to
 
-## What I'm Working On
+- **COS110** — Java programming at UP. Object-oriented programming, data structures, the works.
+- **The Odin Project** — Teaching myself HTML, CSS, and web development from the ground up.
+- **Open source** — Getting into contributing and learning how real codebases are built.
 
-- 🐍 **FNB App Academy** — Python capstone project built with Flet
-- ☕ **COS110** — Java programming fundamentals at UP
-- 🔢 **WTW 146** — Linear Algebra at UP
-- 🌐 **The Odin Project** — HTML, CSS & web dev foundations
+### Tools I use
 
-## Tech Stack
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+### GitHub activity
 
-## GitHub Stats
-
-![Tshegofatso's GitHub stats](https://github-readme-stats.vercel.app/api?username=tshegofatso-masinge&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tshegofatso-masinge&layout=compact&theme=tokyonight)
-
-## Let's Connect
-
-- 📍 Kempton Park, South Africa
-- 📧 Reach me on [GitHub](https://github.com/tshegofatso-masinge)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com?user=tshegofatso-masinge&theme=tokyonight&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com?user=tshegofatso-masinge&hide_border=true" />
+  <img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com?user=tshegofatso-masinge&hide_border=true" />
+</picture>
 
 ---
 
-*"The expert in anything was once a beginner."*
+Based in South Africa. Always learning.
