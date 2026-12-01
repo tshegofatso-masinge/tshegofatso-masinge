@@ -1,6 +1,6 @@
 # Hi there! I'm Tshegofatso Masinge
 
-Computer Science student at the University of Pretoria. I spend most of my time writing Java, building things for the web, and figuring out how stuff works under the hood.
+Computer Science student at the University of Pretoria. I spend most of my time writing C++, building things for the web, and figuring out how stuff works under the hood.
 
 ### What I'm up to
 
